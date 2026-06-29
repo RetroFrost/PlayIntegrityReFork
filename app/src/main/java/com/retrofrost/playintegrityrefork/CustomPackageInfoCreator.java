@@ -1,4 +1,4 @@
-package es.chiteroman.playintegrityfix;
+package com.retrofrost.playintegrityrefork;
 
 import android.content.pm.PackageInfo;
 import android.content.pm.Signature;

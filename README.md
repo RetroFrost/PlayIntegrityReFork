@@ -1,12 +1,12 @@
-# Play Integrity Fork
+# Play Integrity ReFork
 *PIF forked to be more futureproof and develop more methodically*
 
-[![GitHub release (latest by date)](https://img.shields.io/github/v/release/osm0sis/PlayIntegrityFork?label=Release&color=blue&style=flat)](https://github.com/osm0sis/PlayIntegrityFork/releases/latest)
-[![GitHub Release Date](https://img.shields.io/github/release-date/osm0sis/PlayIntegrityFork?label=Release%20Date&color=brightgreen&style=flat)](https://github.com/osm0sis/PlayIntegrityFork/releases)  
-[![Main Releases](https://img.shields.io/github/downloads/osm0sis/PlayIntegrityFork/latest/total?label=Main%20Repo%20Downloads%20%28Latest%20Release%29&color=blue&style=flat)](https://github.com/osm0sis/PlayIntegrityFork/releases/latest)
-[![Main All Releases](https://img.shields.io/github/downloads/osm0sis/PlayIntegrityFork/total?label=Main%20Repo%20Total%20Downloads%20%28All%20Releases%29&color=brightgreen&style=flat)](https://github.com/osm0sis/PlayIntegrityFork/releases)  
-[![KSU Releases](https://img.shields.io/github/downloads/KernelSU-Modules-Repo/playintegrityfix/latest/total?label=KernelSU%20Modules%20Repo%20Downloads%20%28Latest%20Release%29&color=blue&style=flat)](https://github.com/osm0sis/PlayIntegrityFork/releases/latest)
-[![KSU All Releases](https://img.shields.io/github/downloads/KernelSU-Modules-Repo/playintegrityfix/total?label=KernelSU%20Modules%20Repo%20Total%20Downloads%20%28All%20Releases%29&color=brightgreen&style=flat)](https://github.com/osm0sis/PlayIntegrityFork/releases)
+[![GitHub release (latest by date)](https://img.shields.io/github/v/release/RetroFrost/PlayIntegrityReFork?label=Release&color=blue&style=flat)](https://github.com/RetroFrost/PlayIntegrityReFork/releases/latest)
+[![GitHub Release Date](https://img.shields.io/github/release-date/RetroFrost/PlayIntegrityReFork?label=Release%20Date&color=brightgreen&style=flat)](https://github.com/RetroFrost/PlayIntegrityReFork/releases)
+[![Main Releases](https://img.shields.io/github/downloads/RetroFrost/PlayIntegrityReFork/latest/total?label=Main%20Repo%20Downloads%20%28Latest%20Release%29&color=blue&style=flat)](https://github.com/RetroFrost/PlayIntegrityReFork/releases/latest)
+[![Main All Releases](https://img.shields.io/github/downloads/RetroFrost/PlayIntegrityReFork/total?label=Main%20Repo%20Total%20Downloads%20%28All%20Releases%29&color=brightgreen&style=flat)](https://github.com/RetroFrost/PlayIntegrityReFork/releases)
+[![KSU Releases](https://img.shields.io/github/downloads/RetroFrost/PlayIntegrityReFork/latest/total?label=KernelSU%20Modules%20Repo%20Downloads%20%28Latest%20Release%29&color=blue&style=flat)](https://github.com/RetroFrost/PlayIntegrityReFork/releases/latest)
+[![KSU All Releases](https://img.shields.io/github/downloads/RetroFrost/PlayIntegrityReFork/total?label=KernelSU%20Modules%20Repo%20Total%20Downloads%20%28All%20Releases%29&color=brightgreen&style=flat)](https://github.com/RetroFrost/PlayIntegrityReFork/releases)
 
 [![PIFork Official XDA Thread](https://img.shields.io/badge/XDA_Forums-PIFork_Official_Thread-blue?logo=XDA-Developers&logoColor=white)](https://xdaforums.com/t/module-play-integrity-fork-pifork.4761120/)
 
@@ -33,7 +33,7 @@ The module is configured by editing prop or txt (text) files in the module direc
 
 ### About 'custom.pif.prop' file
 
-You can fill out the included template [example.pif.prop](https://raw.githubusercontent.com/osm0sis/PlayIntegrityFork/refs/heads/main/module/example.pif.prop) then rename it to custom.pif.prop to spoof your own custom values. It will be used instead of any included pif.prop (none included currently).
+You can fill out the included template [example.pif.prop](https://raw.githubusercontent.com/RetroFrost/PlayIntegrityReFork/refs/heads/main/module/example.pif.prop) then rename it to custom.pif.prop to spoof your own custom values. It will be used instead of any included pif.prop (none included currently).
 
 Note this is just a template with the current suggested default entries, but with this fork you can include as few or as many android.os.Build class fields and Android system properties as needed to pass DEVICE integrity now and in the future if the checks enforced by Play Integrity change.
 
@@ -58,6 +58,7 @@ A migration may also be performed manually in the module directory with a custom
   - [gen_pif_custom.sh](https://xdaforums.com/t/tools-zips-scripts-osm0sis-odds-and-ends-multiple-devices-platforms.2239421/post-89173470) - Script to generate a custom.pif.prop/.json from device dump build.prop files
   - [pif-test-json-file.sh](https://xdaforums.com/t/module-play-integrity-fix-safetynet-fix.4607985/post-89561228) - Script to automate generating and testing json files to attempt to find working fingerprints
   - [settings.sh](https://github.com/Vagelis1608/The-Pot/blob/main/pifork/settings.sh) - Script to change the PIFork Advanced Settings from the command line
+  - [keybox.sh](https://github.com/RetroFrost/PlayIntegrityReFork/blob/main/module/keybox.sh) - Script to fetch and update a valid keybox.xml for STRONG integrity
 
 - Apps:
   - [FP BETA Checker](https://xdaforums.com/t/tricky-store-bootloader-keybox-spoofing.4683446/post-89754890) - Tasker App to check the estimated expiry of the Pixel Beta/Canary fingerprint and trigger autopif4.sh to update
@@ -67,7 +68,7 @@ A migration may also be performed manually in the module directory with a custom
 
 ### About 'custom.app_replace_list.txt' file
 
-You can customize the included default [app_replace_list.txt](https://raw.githubusercontent.com/osm0sis/PlayIntegrityFork/refs/heads/main/module/app_replace_list.txt) then rename it to custom.app_replace_list.txt to systemlessly replace any additional conflicting custom ROM spoof injection app paths to disable them. Changes take effect after a reboot.
+You can customize the included default [app_replace_list.txt](https://raw.githubusercontent.com/RetroFrost/PlayIntegrityReFork/refs/heads/main/module/app_replace_list.txt) then rename it to custom.app_replace_list.txt to systemlessly replace any additional conflicting custom ROM spoof injection app paths to disable them. Changes take effect after a reboot.
 
 ### About 'autopif4.sh' and 'killpi.sh' script files
 
@@ -170,7 +171,7 @@ The advanced spoofing options add granular control over what exactly gets spoofe
 
 - Changing spoofVendingFinger to a value from a device too dissimilar to your device is NOT recommended; potential negative side effects of spoofing a different device's FINGERPRINT to Play Store include different app availability, incorrect app variants being served and/or loss of device exclusive apps/features. If your ROM does not have a working one it would be best to try to find a different working FINGERPRINT from the same (or similar) device's stock ROM to ensure all will continue to work as expected.
 
-- Leaving spoofVendingSdk enabled is NOT recommended, it [will break](https://github.com/osm0sis/PlayIntegrityFork/pull/30) the behavior of the Play Store to some extent (back gesture/navbar button for all, account sign-in and downloads for higher original ROM SDK_INT) and could have other unintended effects like incorrect app variants being served, crashes, etc. Play Store must be fully set up before (and data not cleared during) enabling spoofVendingSdk or it and PI checks will only crash/hang. It may crash multiple times with various errors before returning a verdict. See the Resources section above for a helpful spoofVendingSdk QSTile toggle app.
+- Leaving spoofVendingSdk enabled is NOT recommended, it [will break](https://github.com/RetroFrost/PlayIntegrityReFork/pull/30) the behavior of the Play Store to some extent (back gesture/navbar button for all, account sign-in and downloads for higher original ROM SDK_INT) and could have other unintended effects like incorrect app variants being served, crashes, etc. Play Store must be fully set up before (and data not cleared during) enabling spoofVendingSdk or it and PI checks will only crash/hang. It may crash multiple times with various errors before returning a verdict. See the Resources section above for a helpful spoofVendingSdk QSTile toggle app.
 
 - For spoofing locked bootloader and attempting to pass <A13 PI STRONG integrity, or A13+ PI DEVICE or STRONG integrity, I only recommend using the latest official [Tricky Store](https://github.com/5ec1cff/TrickyStore) or [TEESimulator](https://github.com/JingMatrix/TEESimulator) release.
 

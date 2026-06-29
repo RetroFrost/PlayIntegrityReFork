@@ -1,4 +1,4 @@
-package es.chiteroman.playintegrityfix;
+package com.retrofrost.playintegrityrefork;
 
 import java.security.Provider;
 
