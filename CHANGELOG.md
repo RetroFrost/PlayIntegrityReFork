@@ -12,4 +12,4 @@
 - Add support for Magisk's file/directory whiteout implementation
 - Update to autopif4 to generate prints using monthly Pixel Canary build info
 
-_[Full changelogs](https://github.com/osm0sis/PlayIntegrityFork/releases)_
+_[Full changelogs](https://github.com/RetroFrost/PlayIntegrityReFork/releases)_

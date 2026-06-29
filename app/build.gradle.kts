@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "es.chiteroman.playintegrityfix"
+    namespace = "com.retrofrost.playintegrityrefork"
     compileSdk = 37
     ndkVersion = "29.0.14206865"
     buildToolsVersion = "37.0.0"
@@ -20,7 +20,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "es.chiteroman.playintegrityfix"
+        applicationId = "com.retrofrost.playintegrityrefork"
         minSdk = 26
         targetSdk = 37
         versionCode = 1

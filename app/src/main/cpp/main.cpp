@@ -385,7 +385,7 @@ private:
 
         LOGD("JNI %s: Loading module class", niceName);
         auto loadClass = env->GetMethodID(clClass, "loadClass", "(Ljava/lang/String;)Ljava/lang/Class;");
-        const char* className = pkgName == VENDING_PACKAGE ? "es.chiteroman.playintegrityfix.EntryPointVending" : "es.chiteroman.playintegrityfix.EntryPoint";
+        const char* className = pkgName == VENDING_PACKAGE ? "com.retrofrost.playintegrityrefork.EntryPointVending" : "com.retrofrost.playintegrityrefork.EntryPoint";
         auto entryClassName = env->NewStringUTF(className);
         auto entryClassObj = env->CallObjectMethod(dexCl, loadClass, entryClassName);
 

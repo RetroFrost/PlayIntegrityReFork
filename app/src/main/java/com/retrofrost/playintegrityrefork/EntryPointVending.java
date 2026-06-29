@@ -1,4 +1,4 @@
-package es.chiteroman.playintegrityfix;
+package com.retrofrost.playintegrityrefork;
 
 import android.annotation.SuppressLint;
 import android.os.Build;
